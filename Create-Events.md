@@ -77,7 +77,7 @@ Please follow these steps to create such setup:
 
      Click on "OK" to finish your setup.
 
-# Unlocking Event #
+### Unlocking Event
 
 ![](http://www.eventmessenger.hyperstack.de/chm_en/Content/imgE.jpg)
 
@@ -106,9 +106,10 @@ Please follow these steps to create such setup:
 
         Example:
         If you would like to check for Mrs. little and Mr. GIANT you could enter "little; giant" as search phrase
-        which will return the desired result. Please be aware to specify the phi among the transpondername in order to   
-        prevent false-positive results when more than one "little" - phrase exists in the locking system.
-        Selecting the "Access Type" could be used to only trigger if the transponder button press resulted in an 
-        "access granted" or "access denied". Surely you could select "Trigger Both" if wanted.
-        "Apply and Exit" will add the set of transponder and attached locks and finish the unlocking event 
-        configuration for one transponder.
+        which will return the desired result. Please be aware to specify the phi among the transpondername in order 
+        to prevent false-positive results when more than one "little" - phrase exists in the locking system. Selecting  
+        the "Access Type" could be used to only trigger if the transponder button press resulted in an "access 
+        granted" or "access denied". Surely you could select "Trigger Both" if wanted. "Apply and Exit" will 
+        add the set of transponder and attached locks and finish the unlocking event configuration for one transponder.
+
+
