@@ -1,4 +1,4 @@
-# Setup #
+# Main Menu #
 
 ![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img16.jpg)
 
