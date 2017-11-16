@@ -30,13 +30,14 @@ After creating an event you might want to add one or more responses to it . Plea
 
 </details>
 
-### Add E-Mail
+### Adding E-Mails
 
 ![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img20.jpg)
 
 <details>
 <summary>Click for english description</summary>
 <br></br>
+
 1. Please provide a sender in the "From" box using the format user@emailserver.domain
 2. Continue to add one or more reciepents. You could add more than one by seperating them with a semicolon.
 3. Choose a subject.
@@ -53,5 +54,38 @@ After creating an event you might want to add one or more responses to it . Plea
   **Hint:** If you leave this blank, a default Message will be send in english.
 
   **BE AWARE:** Availability of placeholders is bound to the event type. A doormonitoring event for example doesnt know anything about the transponder owner. With that said, $transpondername and $transponderphi will be replaced with "$dontcare" if used in an doormonitoring event.
-Please click on "SMTP Settings" to setup the mailserver you would like to use to send the email messages.
+5. Please click on "SMTP Settings" to setup the mailserver you would like to use to send the email messages.
+
+![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img2E.jpg)
+
+    **HINT:** Adding emails without a valid smtp server configuration is not allowed.
+
++ Add the smtp servername with respect of the following format: 'servername.domain'
++ Specify a smtp server port to use.
++ If the Server needs or allows SSL / TLS please check the correspondig box.
++ Check the "Use Credentials" checkbox if authentication is mandatory.
+
+    Apply the smtp server settings to your message by clicking "OK".
+
+<br></br>
+
+    Click on "OK" in your email message dialog to finish the message setup.
+
+</details>
+
+### Adding KMTronic Web Relays
+
+![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img25.jpg)
+
+<details>
+<summary>Click for english description</summary>
+<br></br>
+
+1. Please select a supported type of device.
+2. Please provide the IP address or hostname along with the TCP port that should be used to contact the Device.
+3. Continue to provide the login credentials.
+4. When finished, right click in a blank area within the "Relay Configuration" Group Box on the right.
+
+![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img27.jpg)
+5. Open the Configuration Dialog for the "Web Relay" Device by selecting "Add new Relay Contact..."
 </details>
