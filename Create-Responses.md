@@ -1,4 +1,4 @@
-# Creating a Response #
+# Create Responses #
 
 ![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img1E1.jpg)
 
