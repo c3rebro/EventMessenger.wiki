@@ -6,8 +6,9 @@ After creating an event you might want to add one or more responses to it . Plea
 
 ![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img20.jpg)
 
-
-    Please choose a unique name for your new response.
+### Select a Response
+<details>
+1. Please choose a unique name for your new response.
     Not mandatory: you could add a description to the response wich will be shown in the "add response" overview window when hovering over the response with your mouse arrow.
     Select your desired type of response:
         "Device: KNX":
@@ -21,3 +22,5 @@ After creating an event you might want to add one or more responses to it . Plea
     By clicking the "OK" Button your entire queue will be added to your event.
 
 BE AWARE: You could only add responses that has been configured beforehand.
+
+</details>
