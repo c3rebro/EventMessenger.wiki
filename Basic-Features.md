@@ -1,6 +1,6 @@
 # Main Menu #
 
-![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img1.jpg)
+![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img16.jpg)
 
 ### File ###
 + "Open Project":
