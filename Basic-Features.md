@@ -1,6 +1,6 @@
 # Main Menu #
 
-![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img16.jpg)
+![](https://hyperstack.de/eventmessenger/chm_en/Content/img16.jpg)
 
 ### File ###
 + "Open Project":
@@ -12,7 +12,7 @@
 
 ### Options ###
 
-![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img39.jpg)
+![](https://hyperstack.de/eventmessenger/chm_en/Content/img39.jpg)
 
 + "Language":
   + Please select your preferred default language.
@@ -21,7 +21,7 @@
 
 ### Help ###
 
-![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img35.jpg)
+![](https://hyperstack.de/eventmessenger/chm_en/Content/img35.jpg)
 
 + "Check for Updates":
   + If checked, the software will contact the main project site to check for any newer version of the software. If any, the user will be asked if the update should be applied.
@@ -32,7 +32,7 @@
 
 ### Debug Console ###
 
-![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img1B1.jpg)
+![](https://hyperstack.de/eventmessenger/chm_en/Content/img1B1.jpg)
 
 The Debug Console could be used to generate virtual locking system events without having a real setup. Thus, giving the ability to the user to validate the project setup within the EventMessenger application.
 
