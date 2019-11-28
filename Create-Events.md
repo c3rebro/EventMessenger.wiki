@@ -1,6 +1,6 @@
 # Create Events #
 
-![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img3D1.jpg)
+![](https://hyperstack.de/eventmessenger/chm_en/Content/img3D1.jpg)
 
 In order to respond to events from the locking system management software (LSM Basic Online) you need to create these events in the EventMessenger Software.
 
@@ -11,7 +11,7 @@ In order to respond to events from the locking system management software (LSM B
 
 ### Select an Event 
 
-![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img44.jpg)
+![](https://hyperstack.de/eventmessenger/chm_en/Content/img44.jpg)
 
 
 1. Please enter a unique name for the event you would like to create.
@@ -30,7 +30,7 @@ In order to respond to events from the locking system management software (LSM B
 
 ### Input Event
 
-![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img12.jpg)
+![](https://hyperstack.de/eventmessenger/chm_en/Content/img12.jpg)
 
 In order to trigger an input event, the EventMessenger software needs the number of the input, the edge type (e.g. rising edge: from logical "0" to logical "1") and the address information from the "locknode" or "routernode with io functionality" device that has fired the input event.
 
@@ -49,13 +49,13 @@ Please follow the steps below to create such setup:
 
 You can use the WaveNetManager Software that was shipped with your LSM.Basic.Online Software to determine the address as follows:
 
-![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img18.jpg)
+![](https://hyperstack.de/eventmessenger/chm_en/Content/img18.jpg)
 
      Click on "OK" to finish the Input Event Configuration.
 
 ### Door Monitoring Events
 
-![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img17.jpg)
+![](https://hyperstack.de/eventmessenger/chm_en/Content/img17.jpg)
 
 In order to trigger an doormonitoring event, the EventMessenger software needs the name and serial number informations of the lock that has fired the doormonitoring event along with the desired type of doormonitoring event (e.g. "door has been opend"; "closed"; "locked" "secured" and others). 
 
@@ -79,7 +79,7 @@ Please follow these steps to create such setup:
 
 ### Unlocking Event
 
-![](http://www.eventmessenger.hyperstack.de/chm_en/Content/imgE.jpg)
+![](https://hyperstack.de/eventmessenger/chm_en/Content/imgE.jpg)
 
 In order to trigger an unlocking event, the EventMessenger software needs the name and serial number informations from the set of transponder and added lock(s) pairs that has fired the unlocking event along with the desired type of result (access granted, access denied or both). 
 
