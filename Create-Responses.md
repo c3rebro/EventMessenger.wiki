@@ -1,12 +1,12 @@
 # Create Responses #
 
-![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img1E1.jpg)
+![](https://hyperstack.de/eventmessenger/chm_en/Content/img1E1.jpg)
 
 After creating an event you might want to add one or more responses to it . Please right click on your event in the main window and select "Add / Edit Reponse" to do so.
 
 ### Select a Response
 
-![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img20.jpg)
+![](https://hyperstack.de/eventmessenger/chm_en/Content/img20.jpg)
 
 <details>
 
@@ -32,7 +32,7 @@ After creating an event you might want to add one or more responses to it . Plea
 
 ### Adding E-Mails
 
-![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img20.jpg)
+![](https://hyperstack.de/eventmessenger/chm_en/Content/img20.jpg)
 
 <details>
 <summary>Click for english description</summary>
@@ -56,7 +56,7 @@ After creating an event you might want to add one or more responses to it . Plea
   **BE AWARE:** Availability of placeholders is bound to the event type. A doormonitoring event for example doesnt know anything about the transponder owner. With that said, $transpondername and $transponderphi will be replaced with "$dontcare" if used in an doormonitoring event.
 5. Please click on "SMTP Settings" to setup the mailserver you would like to use to send the email messages.
 
-![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img2E.jpg)
+![](https://hyperstack.de/eventmessenger/chm_en/Content/img2E.jpg)
 
     **HINT:** Adding emails without a valid smtp server configuration is not allowed.
 
@@ -75,7 +75,7 @@ After creating an event you might want to add one or more responses to it . Plea
 
 ### Adding KMTronic Web Relays
 
-![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img25.jpg)
+![](https://hyperstack.de/eventmessenger/chm_en/Content/img25.jpg)
 
 <details>
 <summary>Click for english description</summary>
@@ -86,6 +86,6 @@ After creating an event you might want to add one or more responses to it . Plea
 3. Continue to provide the login credentials.
 4. When finished, right click in a blank area within the "Relay Configuration" Group Box on the right.
 
-![](http://www.eventmessenger.hyperstack.de/chm_en/Content/img27.jpg)
+![](https://hyperstack.de/eventmessenger/chm_en/Content/img27.jpg)
 5. Open the Configuration Dialog for the "Web Relay" Device by selecting "Add new Relay Contact..."
 </details>
